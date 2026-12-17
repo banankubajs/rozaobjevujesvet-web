@@ -34,7 +34,7 @@ T={
  home='Back to the main page'),
 }
 IMGS=['01-zmrzlinarka','02-hasicka','03-veterinarka','04-jerabnice','05-kavarnice','06-prodavacka']
-EMAIL='{{EMAIL}}'
+EMAIL='jakubpruchaa@gmail.com'
 def page(t,body,title,pre,policy=False):
     return f'''<!DOCTYPE html>
 <html lang="{t['lang']}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -65,7 +65,7 @@ PCS='''<h2>Zásady ochrany soukromí</h2><p><b>Platné od 17. 12. 2026</b></p>
 <p><b>Děti:</b> protože hra žádné údaje nesbírá, nesbírá ani údaje dětí. Hra je v souladu se Zásadami Google Play pro rodiny.</p>
 <p><b>Tato webová stránka</b> nepoužívá cookies ani analytické nástroje.</p>
 <p><b>Změny:</b> nová verze zásad bude zveřejněna na této stránce s novým datem.</p>
-<p><b>Kontakt:</b> <a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p><p><a href="./">Zpět na hlavní stránku</a></p>'''
+<p><b>Kontakt:</b> <a href="mailto:jakubpruchaa@gmail.com">jakubpruchaa@gmail.com</a></p><p><a href="./">Zpět na hlavní stránku</a></p>'''
 PEN='''<h2>Privacy policy</h2><p><b>Effective date: 17 December 2026</b></p>
 <p>The game "Róza discovers the world" (Czech title "Róza objevuje svět") was created by Jakub Průcha. The game is made for young children and the author takes their privacy seriously.</p>
 <p><b>What data the game collects:</b> none. The game does not collect, transmit or share any personal data of children or adults. It contains no ads, analytics, tracking, cookies or third-party services. No registration or sign-in is needed.</p>
@@ -75,7 +75,7 @@ PEN='''<h2>Privacy policy</h2><p><b>Effective date: 17 December 2026</b></p>
 <p><b>Children:</b> because the game collects no data, it collects no data from children. The game complies with the Google Play Families policy.</p>
 <p><b>This website</b> uses no cookies or analytics.</p>
 <p><b>Changes:</b> a new version of this policy will be posted on this page with a new date.</p>
-<p><b>Contact:</b> <a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p><p><a href="./">Back to the main page</a></p>'''
+<p><b>Contact:</b> <a href="mailto:jakubpruchaa@gmail.com">jakubpruchaa@gmail.com</a></p><p><a href="./">Back to the main page</a></p>'''
 os.makedirs(OUT+'/en',exist_ok=True)
 open(OUT+'/index.html','w').write(index(T['cs'],''))
 open(OUT+'/en/index.html','w').write(index(T['en'],'../'))
