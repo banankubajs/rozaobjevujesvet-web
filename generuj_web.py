@@ -20,7 +20,7 @@ T={
  lead='Hra pro nejmenší děti od 3 let. Róza si každý den vyzkouší jiné povolání: zmrzlinářku, hasičku, kavárnici, prodavačku, veterinářku a jeřábnici. Ovládá se jen ťuknutím prstem, nic se nemusí číst.',
  jobs='Šest povolání',caps=['Zmrzlinářka','Hasička','Veterinářka','Jeřábnice','Kavárnice','Prodavačka'],
  more='Domeček, farma a ZOO',moretxt='O víkendu má Róza volno: hraje si se zvířátky v domečku, stará se o zvířata na farmě nebo jde do ZOO. Tlačítko Hrát začne dnešním dnem a každý den v týdnu přinese něco jiného.',
- par='Pro rodiče',parl=['Bez reklam a bez odkazů ven z aplikace.','Funguje bez internetu, nežádá žádná oprávnění a nesbírá žádné údaje.','Rodičovský časovač: když čas vyprší, dítě v klidu dohraje kolo a obrazovka se setmí na „Čas na pauzu“.','Čeština a angličtina, skutečné zvuky zvířat, žádný spěch a žádné prohrávání.','Na telefonu i tabletu s Androidem, hraje se na šířku.'],
+ par='Pro rodiče',parl=['Bez reklam a bez odkazů ven z aplikace.','Zmrzlinářka a Jeřábnice jsou zdarma, celou hru odemkne jeden nákup chráněný kontrolou pro dospělé.','Hraje se bez internetu a bez registrace, hra nesbírá osobní údaje.','Rodičovský časovač: když čas vyprší, dítě v klidu dohraje kolo a obrazovka se setmí na „Čas na pauzu“.','Čeština a angličtina, skutečné zvuky zvířat, žádný spěch a žádné prohrávání.','Na telefonu i tabletu s Androidem, hraje se na šířku.'],
  get='Kde hru najdete',gettxt='Hra se připravuje pro Google Play. Brzy ji tu najdete.',
  contact='Kontakt',privacy='Zásady ochrany soukromí',privfile='zasady-ochrany-soukromi.html',terms='Podmínky použití',termsfile='podminky-pouziti.html',copy='© 2026 Jakub Průcha. Všechna práva vyhrazena.',
  home='Zpět na hlavní stránku'),
@@ -28,7 +28,7 @@ T={
  lead='A game for the youngest children, aged 3 and up. Every day Róza tries a different job: ice cream seller, firefighter, barista, shop assistant, vet and crane operator. Everything works with a simple tap and nothing needs to be read.',
  jobs='Six jobs',caps=['Ice cream seller','Firefighter','Vet','Crane operator','Barista','Shop assistant'],
  more='House, farm and zoo',moretxt='On the weekend Róza has time off: she plays with her animal friends at home, looks after the animals on the farm or visits the zoo. The Play button starts with today, and each day of the week brings something new.',
- par='For parents',parl=['No ads and no links out of the app.','Works offline, asks for no permissions and collects no data.','Parent timer: when time is up, the child calmly finishes the round and the screen turns to night with "Time for a break".','English and Czech, real animal sounds, no rush and no losing.','For Android phones and tablets, played in landscape.'],
+ par='For parents',parl=['No ads and no links out of the app.','The ice cream seller and the crane operator are free; a single purchase behind a grown-up check unlocks the whole game.','Played offline and without registration; the game collects no personal data.','Parent timer: when time is up, the child calmly finishes the round and the screen turns to night with "Time for a break".','English and Czech, real animal sounds, no rush and no losing.','For Android phones and tablets, played in landscape.'],
  get='Where to get it',gettxt='The game is coming to Google Play soon.',
  contact='Contact',privacy='Privacy policy',privfile='privacy.html',terms='Terms of use',termsfile='terms.html',copy='© 2026 Jakub Průcha. All rights reserved.',
  home='Back to the main page'),
@@ -56,23 +56,25 @@ def index(t,pre):
 <h2>{t['get']}</h2><p>{t['gettxt']}</p>
 <h2>{t['contact']}</h2><p><a href="mailto:{EMAIL}">{EMAIL}</a></p>'''
     return page(t,b,t['title'],pre)
-PCS='''<h2>Zásady ochrany soukromí</h2><p><b>Platné od 17. 12. 2026</b></p>
+PCS='''<h2>Zásady ochrany soukromí</h2><p><b>Platné od 24. 12. 2026</b></p>
 <p>Hru „Róza objevuje svět“ vytvořil Jakub Průcha. Hra je určena pro malé děti a autor bere ochranu jejich soukromí vážně.</p>
-<p><b>Jaké údaje hra sbírá:</b> žádné. Hra nesbírá, neodesílá ani nesdílí žádné osobní údaje dětí ani dospělých. Nepoužívá reklamy, analytické nástroje, sledování, cookies ani služby třetích stran. Nevyžaduje registraci ani přihlášení.</p>
-<p><b>Oprávnění:</b> aplikace nežádá žádná oprávnění (ani přístup k internetu, fotoaparátu, mikrofonu, poloze či kontaktům). Funguje zcela bez internetu.</p>
-<p><b>Co se ukládá jen v zařízení:</b> hra si přímo v telefonu nebo tabletu pamatuje nastavení (jazyk, zvuk, rodičovský časovač) a to, kde je dítě ve hře. Tyto údaje nikdy neopouštějí zařízení a autor k nim nemá přístup. Smažou se odinstalováním aplikace.</p>
-<p><b>Nákupy a odkazy:</b> hra neobsahuje nákupy ve hře ani odkazy, které by dítě vyvedly mimo aplikaci.</p>
-<p><b>Děti:</b> protože hra žádné údaje nesbírá, nesbírá ani údaje dětí. Hra je v souladu se Zásadami Google Play pro rodiny.</p>
+<p><b>Jaké údaje hra sbírá:</b> žádné. Hra sama nesbírá, neodesílá ani nesdílí žádné osobní údaje dětí ani dospělých. Nepoužívá reklamy, analytické nástroje, sledování ani cookies. Jedinou službou třetí strany v aplikaci je Google Play, přes který se celá hra kupuje. Nevyžaduje registraci ani přihlášení.</p>
+<p><b>Oprávnění a internet:</b> aplikace nežádá o přístup k fotoaparátu, mikrofonu, poloze ani kontaktům. Hraje se bez internetu, připojení je potřeba jen pro nákup. Knihovna Google Play pro nákupy přidává do aplikace oprávnění k nákupům a k internetu a může společnosti Google odesílat technické (diagnostické) údaje o fungování nákupů. Autor k nim nemá přístup.</p>
+<p><b>Co se ukládá jen v zařízení:</b> hra si přímo v telefonu nebo tabletu pamatuje nastavení (jazyk, zvuk, rodičovský časovač) a to, kde je dítě ve hře. Tato nastavení nikdy neopouštějí zařízení a autor k nim nemá přístup. Smažou se odinstalováním aplikace.</p>
+<p><b>Nákup v aplikaci:</b> část hry je zdarma a celou hru lze odemknout jedním jednorázovým nákupem. K nákupu se dítě nedostane omylem, chrání ho kontrola pro dospělé. Platbu zpracovává Google Play podle svých <a href="https://policies.google.com/privacy?hl=cs">zásad ochrany soukromí</a>. Hra se od Google Play v zařízení dozví jen to, jestli je celá hra koupená, a uloží si to v zařízení. Platební údaje hra nevidí a neukládá. Autor vidí v přehledu prodejů Google Play jen údaje o objednávce, které mu Google zpřístupní.</p>
+<p><b>Odkazy:</b> hra neobsahuje reklamy ani odkazy na jiné stránky.</p>
+<p><b>Děti:</b> hra nesbírá osobní údaje dětí. Hra je v souladu se Zásadami Google Play pro rodiny.</p>
 <p><b>Tato webová stránka</b> nepoužívá cookies ani analytické nástroje.</p>
 <p><b>Změny:</b> nová verze zásad bude zveřejněna na této stránce s novým datem.</p>
 <p><b>Kontakt:</b> <a href="mailto:jakubpruchaa@gmail.com">jakubpruchaa@gmail.com</a></p><p><a href="./">Zpět na hlavní stránku</a></p>'''
-PEN='''<h2>Privacy policy</h2><p><b>Effective date: 17 December 2026</b></p>
+PEN='''<h2>Privacy policy</h2><p><b>Effective date: 24 December 2026</b></p>
 <p>The game "Róza discovers the world" (Czech title "Róza objevuje svět") was created by Jakub Průcha. The game is made for young children and the author takes their privacy seriously.</p>
-<p><b>What data the game collects:</b> none. The game does not collect, transmit or share any personal data of children or adults. It contains no ads, analytics, tracking, cookies or third-party services. No registration or sign-in is needed.</p>
-<p><b>Permissions:</b> the app requests no permissions (no internet, camera, microphone, location or contacts access). It works completely offline.</p>
+<p><b>What data the game collects:</b> none. The game itself does not collect, transmit or share any personal data of children or adults. It contains no ads, analytics, tracking or cookies. The only third-party service in the app is Google Play, which is used to buy the whole game. No registration or sign-in is needed.</p>
+<p><b>Permissions and internet:</b> the app does not ask for access to the camera, microphone, location or contacts. The game is played offline; a connection is needed only for the purchase. The Google Play library for purchases adds the billing and internet permissions to the app and may send Google technical (diagnostic) data about how purchases work. The author has no access to it.</p>
 <p><b>What is stored only on the device:</b> the game remembers its settings (language, sound, parent timer) and the child's place in the game on the phone or tablet itself. This data never leaves the device and the author has no access to it. It is deleted when the app is uninstalled.</p>
-<p><b>Purchases and links:</b> the game has no in-app purchases and no links that would take a child out of the app.</p>
-<p><b>Children:</b> because the game collects no data, it collects no data from children. The game complies with the Google Play Families policy.</p>
+<p><b>In-app purchase:</b> part of the game is free and the whole game can be unlocked with a single one-time purchase. A grown-up check keeps children from buying by accident. The payment is processed by Google Play under its <a href="https://policies.google.com/privacy?hl=en">privacy policy</a>. On the device, Google Play only tells the game whether the whole game has been bought, and the game remembers this on the device. The game never sees or stores payment details. In the Google Play sales overview the author sees only the order details Google makes available.</p>
+<p><b>Links:</b> the game has no ads and no links to other websites.</p>
+<p><b>Children:</b> the game does not collect personal data from children. The game complies with the Google Play Families policy.</p>
 <p><b>This website</b> uses no cookies or analytics.</p>
 <p><b>Changes:</b> a new version of this policy will be posted on this page with a new date.</p>
 <p><b>Contact:</b> <a href="mailto:jakubpruchaa@gmail.com">jakubpruchaa@gmail.com</a></p><p><a href="./">Back to the main page</a></p>'''
