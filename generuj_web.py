@@ -23,7 +23,7 @@ T={
  par='Pro rodiče',parl=['Bez reklam a bez odkazů ven z aplikace.','Zmrzlinářka a Jeřábnice jsou zdarma, celou hru odemkne jeden nákup chráněný kontrolou pro dospělé.','Hraje se bez internetu a bez registrace, hra nesbírá osobní údaje.','Rodičovský časovač: když čas vyprší, dítě v klidu dohraje kolo a obrazovka se setmí na „Čas na pauzu“.','Čeština a angličtina, skutečné zvuky zvířat, žádný spěch a žádné prohrávání.','Na telefonu i tabletu s Androidem, hraje se na šířku.'],
  get='Kde hru najdete',gettxt='Hra se připravuje pro Google Play. Brzy ji tu najdete.',
  contact='Kontakt',privacy='Zásady ochrany soukromí',privfile='zasady-ochrany-soukromi.html',terms='Podmínky použití',termsfile='podminky-pouziti.html',copy='© 2026 Jakub Průcha. Všechna práva vyhrazena.',
- who='Jakub Průcha, IČO 30384567, podnikatel zapsaný v živnostenském rejstříku',home='Zpět na hlavní stránku'),
+ who='Jakub Průcha, IČO 30384567, podnikatel zapsaný v živnostenském rejstříku<br>Sídlo: Nýřanská 1294/38, 323 00 Plzeň',home='Zpět na hlavní stránku'),
 'en':dict(lang='en',title='Róza discovers the world',other='../',otherlbl='Česky',
  lead='A game for the youngest children, aged 3 and up. Every day Róza tries a different job: ice cream seller, firefighter, barista, shop assistant, vet and crane operator. Everything works with a simple tap and nothing needs to be read.',
  jobs='Six jobs',caps=['Ice cream seller','Firefighter','Vet','Crane operator','Barista','Shop assistant'],
@@ -31,7 +31,7 @@ T={
  par='For parents',parl=['No ads and no links out of the app.','The ice cream seller and the crane operator are free; a single purchase behind a grown-up check unlocks the whole game.','Played offline and without registration; the game collects no personal data.','Parent timer: when time is up, the child calmly finishes the round and the screen turns to night with "Time for a break".','English and Czech, real animal sounds, no rush and no losing.','For Android phones and tablets, played in landscape.'],
  get='Where to get it',gettxt='The game is coming to Google Play soon.',
  contact='Contact',privacy='Privacy policy',privfile='privacy.html',terms='Terms of use',termsfile='terms.html',copy='© 2026 Jakub Průcha. All rights reserved.',
- who='Jakub Průcha, company ID (IČO) 30384567, a sole trader in the Czech Trade Register',home='Back to the main page'),
+ who='Jakub Průcha, company ID (IČO) 30384567, a sole trader in the Czech Trade Register<br>Registered address: Nýřanská 1294/38, 323 00 Plzeň, Czech Republic',home='Back to the main page'),
 }
 IMGS=['01-zmrzlinarka','02-hasicka','03-veterinarka','04-jerabnice','05-kavarnice','06-prodavacka']
 EMAIL='jakubpruchaa@gmail.com'
@@ -87,7 +87,7 @@ PEN='''<h2>Privacy policy</h2><p><b>Effective date: 24 December 2026</b></p>
 <p><b>Changes:</b> a new version of this policy will be posted on this page with a new date.</p>
 <p><b>Contact:</b> <a href="mailto:jakubpruchaa@gmail.com">jakubpruchaa@gmail.com</a></p><p><a href="./">Back to the main page</a></p>'''
 TCS='''<h2>Podmínky použití</h2><p><b>Platné od 24. 12. 2026</b></p>
-<p><b>Kdo hru nabízí:</b> hru „Róza objevuje svět“ vytvořil a nabízí Jakub Průcha, podnikatel zapsaný v živnostenském rejstříku, IČO 30384567, Česká republika. Kontakt: <a href="mailto:jakubpruchaa@gmail.com">jakubpruchaa@gmail.com</a>. Adresa je uvedena v profilu vývojáře na Google Play.</p>
+<p><b>Kdo hru nabízí:</b> hru „Róza objevuje svět“ vytvořil a nabízí Jakub Průcha, podnikatel zapsaný v živnostenském rejstříku, IČO 30384567, se sídlem Nýřanská 1294/38, 323 00 Plzeň, Česká republika. Kontakt: <a href="mailto:jakubpruchaa@gmail.com">jakubpruchaa@gmail.com</a>.</p>
 <p><b>Pro koho hra je:</b> hra je určena pro děti od 3 let. Malé děti by si měly hrát pod dohledem rodiče nebo jiné dospělé osoby. Doporučujeme hrát v kratších časových úsecích a dělat přestávky; k tomu slouží rodičovský časovač ve hře. Rodič odpovídá za to, jak a jak dlouho dítě zařízení používá.</p>
 <p><b>Souhlas rodiče:</b> s podmínkami souhlasí za dítě rodič nebo jiný zákonný zástupce. Nákup smí provést jen dospělý.</p>
 <p><b>Zdraví a epilepsie:</b> malá část lidí může mít při sledování blikajícího světla nebo obrazovky epileptický záchvat, i když ho dřív nikdy neměla. Hra je klidná a rychlému blikání se vyhýbá, úplně ale riziko vyloučit nejde. Má-li dítě nebo někdo v rodině epilepsii, poraďte se před hraním s lékařem. Při závrati, poruše vidění, záškubech nebo zmatenosti hru hned vypněte a vyhledejte lékaře.</p>
@@ -98,7 +98,7 @@ TCS='''<h2>Podmínky použití</h2><p><b>Platné od 24. 12. 2026</b></p>
 <p><b>Reklamace a spory:</b> s problémem nebo reklamací se obraťte na uvedený e-mail. Spotřebitel může spor řešit i mimosoudně u České obchodní inspekce (<a href="https://coi.gov.cz/informace-o-adr/">coi.gov.cz/informace-o-adr</a>). Tyto podmínky se řídí právem České republiky; spotřebitelům zůstává ochrana, kterou jim dává právo státu, kde žijí.</p>
 <p><b>Změny:</b> nová verze podmínek bude zveřejněna na této stránce s novým datem.</p><p><a href="./">Zpět na hlavní stránku</a></p>'''
 TEN='''<h2>Terms of use</h2><p><b>Effective date: 24 December 2026</b></p>
-<p><b>Who offers the game:</b> the game "Róza discovers the world" (Czech title "Róza objevuje svět") is created and offered by Jakub Průcha, a sole trader registered in the Czech Republic, company ID (IČO) 30384567. Contact: <a href="mailto:jakubpruchaa@gmail.com">jakubpruchaa@gmail.com</a>. The address is shown in the developer profile on Google Play.</p>
+<p><b>Who offers the game:</b> the game "Róza discovers the world" (Czech title "Róza objevuje svět") is created and offered by Jakub Průcha, a sole trader registered in the Czech Republic, company ID (IČO) 30384567, registered address Nýřanská 1294/38, 323 00 Plzeň, Czech Republic. Contact: <a href="mailto:jakubpruchaa@gmail.com">jakubpruchaa@gmail.com</a>.</p>
 <p><b>Who the game is for:</b> the game is made for children aged 3 and up. Young children should play under the supervision of a parent or another adult. We recommend short play sessions with breaks; the parent timer in the game helps with this. Parents are responsible for how and how long the child uses the device.</p>
 <p><b>Parental consent:</b> a parent or legal guardian accepts these terms on behalf of the child. Only an adult may make the purchase.</p>
 <p><b>Health and epilepsy:</b> a small number of people may have an epileptic seizure when looking at flashing lights or a screen, even if they have never had one before. The game is calm and avoids rapid flashing, but the risk cannot be ruled out completely. If your child or anyone in the family has epilepsy, ask a doctor before playing. In case of dizziness, altered vision, twitching or confusion, stop the game at once and see a doctor.</p>
