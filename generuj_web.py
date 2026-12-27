@@ -21,7 +21,7 @@ footer{text-align:center;color:#666;font-size:.9rem;padding:20px}footer a{color:
 .btn:hover,.btn:focus{background:#1b6b2e}'''
 T={
 'cs':dict(lang='cs',title='Róza objevuje svět',other='en/',otherlbl='English',
- lead='Hra pro nejmenší děti od 3 let. Róza si každý den vyzkouší jiné povolání: zmrzlinářku, hasičku, kavárnici, prodavačku, veterinářku a jeřábnici. Hra se ovládá jednoduše prstem a dítě nemusí umět číst.',
+ lead='Hra pro nejmenší děti od 3 let. Róza si každý den vyzkouší jiné povolání: zmrzlinářku, hasičku, kavárnici, prodavačku, veterinářku a jeřábnici. Hra se ovládá prstem a dítě nemusí umět číst.',
  jobs='Šest povolání',caps=['Zmrzlinářka','Hasička','Veterinářka','Jeřábnice','Kavárnice','Prodavačka'],
  more='Domeček, farma a ZOO',moretxt='O víkendu má Róza volno: hraje si se zvířátky v domečku, stará se o zvířata na farmě nebo jde do ZOO. Tlačítko Hrát začne dnešním dnem a každý den v týdnu přinese něco jiného.',
  par='Pro rodiče',parl=['Bez reklam a bez odkazů ven z aplikace.','Zmrzlinářka a Jeřábnice jsou zdarma, celou hru odemkne jeden nákup chráněný kontrolou pro dospělé.','Hraje se bez internetu a bez registrace, hra nesbírá osobní údaje.','Rodičovský časovač: když čas vyprší, dítě v klidu dohraje kolo a obrazovka se setmí na „Čas na pauzu“.','Čeština a angličtina, skutečné zvuky zvířat, žádný spěch a žádné prohrávání.','Na telefonu i tabletu s Androidem, hraje se na šířku.'],
@@ -29,7 +29,7 @@ T={
  contact='Kontakt',privacy='Zásady ochrany soukromí',privfile='zasady-ochrany-soukromi.html',terms='Podmínky použití',termsfile='podminky-pouziti.html',copy='© 2026 Jakub Průcha. Všechna práva vyhrazena.',
  who='Jakub Průcha, IČO 30384567, podnikatel zapsaný v živnostenském rejstříku<br>Sídlo: Nýřanská 1294/38, 323 00 Plzeň',home='Zpět na hlavní stránku'),
 'en':dict(lang='en',title='Róza discovers the world',other='../',otherlbl='Česky',
- lead='A game for the youngest children, aged 3 and up. Every day Róza tries a different job: ice cream seller, firefighter, barista, shop assistant, vet and crane operator. The game is played simply with a finger, and children do not need to know how to read.',
+ lead='A game for the youngest children, aged 3 and up. Every day Róza tries a different job: ice cream seller, firefighter, barista, shop assistant, vet and crane operator. The game is played with a finger, and children do not need to know how to read.',
  jobs='Six jobs',caps=['Ice cream seller','Firefighter','Vet','Crane operator','Barista','Shop assistant'],
  more='House, farm and zoo',moretxt='On the weekend Róza has time off: she plays with her animal friends at home, looks after the animals on the farm or visits the zoo. The Play button starts with today, and each day of the week brings something new.',
  par='For parents',parl=['No ads and no links out of the app.','The ice cream seller and the crane operator are free; a single purchase behind a grown-up check unlocks the whole game.','Played offline and without registration; the game collects no personal data.','Parent timer: when time is up, the child calmly finishes the round and the screen turns to night with "Time for a break".','English and Czech, real animal sounds, no rush and no losing.','For Android phones and tablets, played in landscape.'],
