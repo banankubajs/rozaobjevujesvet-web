@@ -1,5 +1,6 @@
 import os,html
 OUT='.'
+STORE='https://play.google.com/store/apps/details?id=cz.roza.objevujesvet'
 CSS='''*{box-sizing:border-box}body{margin:0;font-family:"Trebuchet MS",Arial,sans-serif;color:#2b2b2b;background:#eaf6ff;line-height:1.55}
 header{background:linear-gradient(#9fd8ff,#d6f0ff);padding:28px 16px 18px;text-align:center}
 header img.icon{width:96px;height:96px;border-radius:22px;box-shadow:0 4px 14px rgba(0,0,0,.15)}
@@ -14,14 +15,17 @@ h2{color:#2e8b3d;margin-top:1.6em}
 .grid img{width:100%;display:block}.grid figcaption{padding:8px 12px;font-weight:bold}
 ul{padding-left:1.2em}.card{background:#fff;border-radius:14px;padding:16px 20px;box-shadow:0 3px 10px rgba(0,0,0,.08)}
 footer{text-align:center;color:#666;font-size:.9rem;padding:20px}footer a{color:#1f6fb5}
-.policy{max-width:760px}'''
+.policy{max-width:760px}
+.get{text-align:center;margin:18px 0}
+.btn{display:inline-block;background:#24803a;color:#fff;font-weight:bold;font-size:1.25rem;text-decoration:none;padding:14px 30px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.btn:hover,.btn:focus{background:#1b6b2e}'''
 T={
 'cs':dict(lang='cs',title='Róza objevuje svět',other='en/',otherlbl='English',
  lead='Hra pro nejmenší děti od 3 let. Róza si každý den vyzkouší jiné povolání: zmrzlinářku, hasičku, kavárnici, prodavačku, veterinářku a jeřábnici. Ovládá se jen ťuknutím prstem, nic se nemusí číst.',
  jobs='Šest povolání',caps=['Zmrzlinářka','Hasička','Veterinářka','Jeřábnice','Kavárnice','Prodavačka'],
  more='Domeček, farma a ZOO',moretxt='O víkendu má Róza volno: hraje si se zvířátky v domečku, stará se o zvířata na farmě nebo jde do ZOO. Tlačítko Hrát začne dnešním dnem a každý den v týdnu přinese něco jiného.',
  par='Pro rodiče',parl=['Bez reklam a bez odkazů ven z aplikace.','Zmrzlinářka a Jeřábnice jsou zdarma, celou hru odemkne jeden nákup chráněný kontrolou pro dospělé.','Hraje se bez internetu a bez registrace, hra nesbírá osobní údaje.','Rodičovský časovač: když čas vyprší, dítě v klidu dohraje kolo a obrazovka se setmí na „Čas na pauzu“.','Čeština a angličtina, skutečné zvuky zvířat, žádný spěch a žádné prohrávání.','Na telefonu i tabletu s Androidem, hraje se na šířku.'],
- get='Kde hru najdete',gettxt='Hra se připravuje pro Google Play. Brzy ji tu najdete.',
+ get='Kde hru najdete',gettxt='Hra je ke stažení na Google Play pro telefony a tablety s Androidem.',btn='Stáhnout na Google Play',
  contact='Kontakt',privacy='Zásady ochrany soukromí',privfile='zasady-ochrany-soukromi.html',terms='Podmínky použití',termsfile='podminky-pouziti.html',copy='© 2026 Jakub Průcha. Všechna práva vyhrazena.',
  who='Jakub Průcha, IČO 30384567, podnikatel zapsaný v živnostenském rejstříku<br>Sídlo: Nýřanská 1294/38, 323 00 Plzeň',home='Zpět na hlavní stránku'),
 'en':dict(lang='en',title='Róza discovers the world',other='../',otherlbl='Česky',
@@ -29,7 +33,7 @@ T={
  jobs='Six jobs',caps=['Ice cream seller','Firefighter','Vet','Crane operator','Barista','Shop assistant'],
  more='House, farm and zoo',moretxt='On the weekend Róza has time off: she plays with her animal friends at home, looks after the animals on the farm or visits the zoo. The Play button starts with today, and each day of the week brings something new.',
  par='For parents',parl=['No ads and no links out of the app.','The ice cream seller and the crane operator are free; a single purchase behind a grown-up check unlocks the whole game.','Played offline and without registration; the game collects no personal data.','Parent timer: when time is up, the child calmly finishes the round and the screen turns to night with "Time for a break".','English and Czech, real animal sounds, no rush and no losing.','For Android phones and tablets, played in landscape.'],
- get='Where to get it',gettxt='The game is coming to Google Play soon.',
+ get='Where to get it',gettxt='The game is available on Google Play for Android phones and tablets.',btn='Get it on Google Play',
  contact='Contact',privacy='Privacy policy',privfile='privacy.html',terms='Terms of use',termsfile='terms.html',copy='© 2026 Jakub Průcha. All rights reserved.',
  who='Jakub Průcha, company ID (IČO) 30384567, a sole trader in the Czech Trade Register<br>Registered address: Nýřanská 1294/38, 323 00 Plzeň, Czech Republic',home='Back to the main page'),
 }
@@ -48,12 +52,14 @@ def page(t,body,title,pre,policy=False):
 def index(t,pre):
     l=t['lang']
     g=''.join(f'<figure><img src="{pre}img/{l}-{n}.jpg" alt="{c}" loading="lazy"><figcaption>{c}</figcaption></figure>' for n,c in zip(IMGS,t['caps']))
-    b=f'''<p class="lead">{html.escape(t['lead'])}</p><br>
+    btn=f'<p class="get"><a class="btn" href="{STORE}">{t["btn"]}</a></p>'
+    b=f'''<p class="lead">{html.escape(t['lead'])}</p>
+{btn}
 <img class="banner" src="{pre}img/banner-{l}.jpg" alt="{html.escape(t['title'])}">
 <h2>{t['jobs']}</h2><div class="grid">{g}</div>
 <h2>{t['more']}</h2><p>{html.escape(t['moretxt'])}</p>
 <h2>{t['par']}</h2><div class="card"><ul>{''.join('<li>'+html.escape(x)+'</li>' for x in t['parl'])}</ul></div>
-<h2>{t['get']}</h2><p>{t['gettxt']}</p>
+<h2>{t['get']}</h2><p>{t['gettxt']}</p>{btn}
 <h2>{t['contact']}</h2><p>{t['who']}<br><a href="mailto:{EMAIL}">{EMAIL}</a></p>'''
     return page(t,b,t['title'],pre)
 PCS='''<h2>Zásady ochrany soukromí</h2><p><b>Platné od 24. 12. 2026</b></p>
